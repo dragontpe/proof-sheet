@@ -1,0 +1,3 @@
+Download the ImageMagick portable/static binary for Windows and place the `magick.exe` executable here.
+
+Download from https://imagemagick.org/script/download.php — use the portable/static build so no installation is required.

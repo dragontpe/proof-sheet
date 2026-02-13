@@ -1,0 +1,18 @@
+# ImageMagick binaries (users download these themselves)
+proof-sheet.lrplugin/bin/mac/magick
+proof-sheet.lrplugin/bin/win/magick.exe
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Editors
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

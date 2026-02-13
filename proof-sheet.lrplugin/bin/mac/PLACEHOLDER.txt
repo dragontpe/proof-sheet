@@ -1,0 +1,6 @@
+Download the ImageMagick portable/static binary for macOS and place the `magick` executable here.
+
+Download from https://imagemagick.org/script/download.php — use the portable/static build so no installation is required.
+
+After placing the binary here, make sure it is executable:
+  chmod +x magick
